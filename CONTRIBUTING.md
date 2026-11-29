@@ -32,7 +32,7 @@ PTC account.
 
 1. Keep each PR focused on one change.
 2. Use the asynchronous Playwright API only (`playwright.async_api`).
-3. Update `README.md` and `CHANGELOG.md` when behavior changes.
+3. Update `README.md` when behavior changes.
 4. Run `python -m py_compile server.py login_ptc.py` and the tests.
 5. Check `git status` before committing to confirm no ignored/sensitive file
    is staged.
