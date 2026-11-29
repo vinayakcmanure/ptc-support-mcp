@@ -198,20 +198,3 @@ The complete SQL published by PTC is intentionally not reproduced here. Authoriz
 This recommendation prioritizes **PTC alignment, upgradeability, security, maintainability, and minimum sustainable customization**.
 
 ---
-
-## Verification guidance
-
-Validate the design in a non-production environment:
-
-- confirm the exact Windchill maintenance release and CPS;
-- retrieve a known Variant Specification through the proposed supported route;
-- compare selected Choice IDs/values with the Windchill UI;
-- validate option-to-choice mapping;
-- test Variant Specifications with multiple revisions/iterations;
-- test different expression modes;
-- confirm access-control behavior with representative user roles;
-- measure performance for realistic volumes;
-- compare read-only diagnostic query results with the supported API/WRS response;
-- document any release-specific deviations.
-
----
