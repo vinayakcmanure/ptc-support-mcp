@@ -83,48 +83,10 @@ The selected choices are represented through `ATONavigationFilterChoiceLink`. Op
 
 ## Detailed relationship diagram
 
-```mermaid
-flowchart TD
-    WP[WTPart\niteration row]
-    VS[VariantSpec\nversion/iteration row]
-    VSM[VariantSpecMaster\nname]
-    NC[NavigationCriteria]
-    NF[ATONavigationFilter]
-    NFCL[ATONavigationFilterChoiceLink\nselected-choice link]
-    CM[ATOChoiceMaster\nchoice number]
-    OCML[OptionChoiceMasterLink\nchoice-to-option link]
-    O[ATOOption2\noption version row]
-    OM[ATOOption2Master\noption name]
-    OS[OptionSet\noptional/article-specific]
-    OSM[OptionSetMaster\narticle-specific]
-    OSML[OptionSetMemberLink\narticle-specific]
-    WPM[WTPartMaster\ninferred]
+<img width="1606" height="561" alt="image" src="https://github.com/user-attachments/assets/1614c0fb-5439-4e8b-a02d-d74a51c24e5b" />
+<img width="1595" height="622" alt="image" src="https://github.com/user-attachments/assets/5e9baa2e-96ce-4c6c-bd83-0bd3c27593c7" />
 
-    WP -->|ida2a2 = ida3a10| VS
-    VS -->|ida3masterreference = ida2a2| VSM
-    VS -->|ida3d10 = ida2a2| NC
-    NC -->|ida2a2 = ida3a4| NF
-    NF -->|ida2a2 = ida3a5| NFCL
-    NFCL -->|ida3b5 = ida2a2| CM
-    CM -->|ida2a2 = ida3b5| OCML
-    OCML -->|ida3a5 = ida2a2| O
-    O -->|ida3masterreference = ida2a2| OM
 
-    NF -. optional in CS473935 .->|ida3a6 = ida2a2| OS
-    OS -. CS452549 only .->|ida3masterreference = ida2a2| OSM
-    OSML -. CS452549 only .->|ida3a5 = ida2a2| OS
-    OSML -. CS452549 only .->|ida3b5 = ida2a2| CM
-
-    WP -. inferred; not used by cited query .->|ida3masterreference = ida2a2| WPM
-
-    classDef documented fill:#e8f4ff,stroke:#1d70b8,color:#0b2239;
-    classDef articleSpecific fill:#fff4d6,stroke:#b7791f,color:#3d2c00;
-    classDef inferred fill:#f2e8ff,stroke:#805ad5,color:#24113d;
-
-    class WP,VS,VSM,NC,NF,NFCL,CM,OCML,O,OM documented;
-    class OS,OSM,OSML articleSpecific;
-    class WPM inferred;
-```
 
 ### Legend
 
