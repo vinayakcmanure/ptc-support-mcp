@@ -1,0 +1,40 @@
+# --- Secrets and local authentication state (NEVER commit) ---
+.env
+.env.*
+!.env.example
+.ptc-browser-profile/
+
+# --- Python environments and caches ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Build artifacts ---
+build/
+dist/
+*.egg-info/
+
+# --- Logs, diagnostics, test and browser output ---
+*.log
+playwright-report/
+test-results/
+screenshots/
+debug/
+tmp/
+temp/
+
+# --- IDE and OS files ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Local Claude Code settings ---
+.claude/settings.local.json

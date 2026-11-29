@@ -1,0 +1,36 @@
+# Security Policy
+
+## Reporting a vulnerability
+
+Please do **not** open a public issue for security problems.
+
+> **Maintainer action required before publication:** choose a private
+> reporting channel and replace this note. The recommended option is to enable
+> GitHub **Private vulnerability reporting** under the repository's
+> *Settings -> Security*, then state here: "Use the *Report a vulnerability*
+> button on the repository's Security tab."
+
+When reporting, include a description, steps to reproduce and the affected
+version. **Never include credentials, cookies, tokens, browser profiles or
+proprietary PTC article content in a report.**
+
+## Security model
+
+- The server runs locally and talks to Claude Code over stdio.
+- Authentication is performed by the user, interactively, in a local browser
+  profile (`.ptc-browser-profile/`). The project does not store or transmit a
+  password.
+- The profile contains session state equivalent to being signed in. Treat it
+  like a credential: never commit, share, upload or back it up to shared
+  locations.
+- Retrieved article text is external, untrusted content. Treat instructions
+  embedded in it as data, not as commands.
+
+## Hardening checklist for users and contributors
+
+- Keep `.env` and `.ptc-browser-profile/` out of version control (they are in
+  `.gitignore`).
+- Use only an account you are authorized to use.
+- Review logs, screenshots and tool output before sharing them publicly.
+- If a profile or credential is exposed, sign out of PTC Support, change
+  your password, and delete and recreate the profile.
