@@ -111,28 +111,6 @@ The selected choices are represented through `ATONavigationFilterChoiceLink`. Op
 
 ---
 
-## Role of each object/table
-
-| Object/table | Role in the path | Evidence status |
-|---|---|---|
-| `WTPart` | Starting part iteration associated with the Variant Specification | Documented |
-| `VariantSpec` | Versioned Variant Specification row linked to the part, master, and NavigationCriteria | Documented |
-| `VariantSpecMaster` | Supplies the Variant Specification master identity/name | Documented |
-| `NavigationCriteria` | Connects the Variant Specification to its navigation/filter definition | Documented |
-| `ATONavigationFilter` | Holds the navigation filter associated with the criteria | Documented |
-| `ATONavigationFilterChoiceLink` | Links the filter to selected choice masters | Documented |
-| `ATOChoiceMaster` | Master identity of a selected choice; the published query returns the choice number | Documented |
-| `OptionChoiceMasterLink` | Links a choice master to an option version row | Documented |
-| `ATOOption2` | Versioned option row | Documented |
-| `ATOOption2Master` | Option master; the published query returns the option name | Documented |
-| `OptionSet` | Optional association from the navigation filter in the principal article | Documented but optional/article-sensitive |
-| `OptionSetMaster` | OptionSet master relationship | Article-specific / unofficial |
-| `OptionSetMemberLink` | OptionSet membership relationship to choices | Article-specific / unofficial |
-| `ChoiceMappableChoiceLink` | Alternative selection-link behavior described for Windchill 11.0 / another expression mode | Release/mode specific |
-| `WTPartMaster` | Normal Windchill master relationship for WTPart, but not part of the retrieved article's selection query | Inferred |
-
----
-
 ## Documented facts, inferences, and open points
 
 ### PTC-documented in the retrieved evidence
