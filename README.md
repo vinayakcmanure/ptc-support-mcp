@@ -215,6 +215,13 @@ Explicit requests:
 - "Retrieve CS123456 (placeholder) and compare its Applies To with
   Windchill 13.0.2.x."
 
+Worked example:
+
+- [Variant Specification Example](Variant%20Specification%20Example.md):
+  retrieving the selected Options and Choices from a Windchill Variant
+  Specification, from the Claude Code prompt through the evidence, the
+  database relationship diagram and the architect-level recommendation.
+
 ## 🧠 Automatic Windchill Analysis
 
 When your project's `CLAUDE.md` contains suitable instructions, you can ask
@@ -262,6 +269,7 @@ ptc-support-mcp/
 ├── CLAUDE.md
 ├── SECURITY.md
 ├── CONTRIBUTING.md
+├── Variant Specification Example.md
 ├── LICENSE
 ├── .env.example
 ├── .gitignore
@@ -275,6 +283,7 @@ ptc-support-mcp/
 | `login_ptc.py` | One-time interactive sign-in that creates the browser profile. |
 | `requirements.txt` | Python dependencies (`mcp` is pinned below 2.0). |
 | `CLAUDE.md` | Optional project guidance for Claude Code. |
+| `Variant Specification Example.md` | Worked example: selected Options and Choices of a Variant Specification. |
 | `.env.example` | Non-sensitive configuration template. |
 | `tests/test_parsing.py` | Offline unit tests using synthetic data only. |
 
