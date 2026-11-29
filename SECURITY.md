@@ -2,17 +2,22 @@
 
 ## Reporting a vulnerability
 
-Please do **not** open a public issue for security problems.
+Please do **not** open a public issue or pull request for security problems.
 
-> **Maintainer action required before publication:** choose a private
-> reporting channel and replace this note. The recommended option is to enable
-> GitHub **Private vulnerability reporting** under the repository's
-> *Settings -> Security*, then state here: "Use the *Report a vulnerability*
-> button on the repository's Security tab."
+**Preferred method:** use GitHub's private vulnerability reporting. Go to the
+repository's **Security** tab and choose **Report a vulnerability**. This
+keeps the report private between you and the maintainer.
+
+If that option is not available to you, open a public issue that says only
+that you would like to report a security concern, with **no technical
+details**, and the maintainer will arrange a private channel through GitHub.
 
 When reporting, include a description, steps to reproduce and the affected
 version. **Never include credentials, cookies, tokens, browser profiles or
 proprietary PTC article content in a report.**
+
+This is a community project maintained on a best-effort basis; there is no
+guaranteed response time.
 
 ## Security model
 

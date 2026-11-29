@@ -112,7 +112,7 @@ repository.
 
 ```powershell
 # 1. Clone
-git clone <repository-url> C:\path\to\ptc-support-mcp
+git clone https://github.com/vinayakcmanure/ptc-support-mcp.git C:\path\to\ptc-support-mcp
 cd C:\path\to\ptc-support-mcp
 
 # 2. Virtual environment
@@ -262,12 +262,18 @@ to their respective owners. You must comply with applicable license
 agreements, support terms, confidentiality obligations and organizational
 policies. The software is provided "as is", without warranty.
 
+The MIT License covers only this project's source code. It does not grant
+rights to PTC proprietary content, trademarks, services, documentation or
+Technical Support Knowledge Base content.
+
 ## License
 
-A license has not been selected yet. *(Maintainer: decide before publication.
-A permissive license such as MIT is a common choice. It covers only this
-project's source code and grants no rights to PTC content, trademarks or
-services.)*
+This project's source code is released under the [MIT License](LICENSE).
+
+The license applies **only** to this project's source code. It does **not**
+grant any rights to PTC proprietary content, trademarks, services,
+documentation or Technical Support Knowledge Base content, which remain
+subject to PTC's own terms.
 
 ## Contributing
 
