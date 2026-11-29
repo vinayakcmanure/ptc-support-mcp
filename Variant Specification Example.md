@@ -86,15 +86,6 @@ The selected choices are represented through `ATONavigationFilterChoiceLink`. Op
 <img width="1606" height="561" alt="image" src="https://github.com/user-attachments/assets/1614c0fb-5439-4e8b-a02d-d74a51c24e5b" />
 <img width="1595" height="622" alt="image" src="https://github.com/user-attachments/assets/5e9baa2e-96ce-4c6c-bd83-0bd3c27593c7" />
 
-
-
-### Legend
-
-- **Blue nodes / solid edges:** documented in the principal retrieved PTC article path.
-- **Amber nodes / dotted edges:** article-specific, optional, or unofficial evidence that requires additional validation.
-- **Purple node / dotted edge:** architectural inference, not established by the retrieved article joins.
-- Cardinalities are intentionally omitted because the retrieved evidence does not establish them reliably.
-
 ---
 
 ## Join ledger
