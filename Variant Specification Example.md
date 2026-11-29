@@ -110,31 +110,6 @@ The selected choices are represented through `ATONavigationFilterChoiceLink`. Op
 | H | `wtpart.ida3masterreference = wtpartmaster.ida2a2` | Inferred, not used by the cited query | Architectural interpretation |
 
 ---
-
-## Documented facts, inferences, and open points
-
-### PTC-documented in the retrieved evidence
-
-- The principal join path from `WTPart` to `VariantSpec`, `NavigationCriteria`, selected choice masters, option rows, and option masters.
-- The master/version relationships for `VariantSpec` and option objects.
-- The use of link tables to resolve selected choices and their options.
-- A WRS/NavigationCriteria route for obtaining choice selections when a documented supported Java API is unavailable.
-
-### Architectural inferences
-
-- `ida2a2` behaves as the row identifier targeted by the published joins, while `ida3...` columns behave as references. This is consistent across the cited joins, but the retrieved articles do not formally define the naming convention.
-- The `WTPartMaster` relationship is normal Windchill architecture but is not needed by, or documented in, the principal selection query.
-- Duplicate rows may occur when multiple versions/iterations satisfy joins and no latest-iteration filtering is applied. Validate this against the exact release and data.
-
-### Open technical questions
-
-- Whether a WRS Choice identifier maps directly to `ATOChoiceMaster.ida2a2` or another persisted row must be verified before correlating REST output with database results.
-- The published SQL returns option names and choice numbers, but the retrieved evidence does not establish the column for the human-readable choice name.
-- The appropriate link table can vary by expression mode and release. Confirm whether the target system uses `ATONavigationFilterChoiceLink`, `ChoiceMappableChoiceLink`, or another supported representation.
-- Validate the effect of optional OptionSet relationships in the target release.
-
----
-
 ## Query logic summary
 
 The principal documented query logic can be summarized as follows:
